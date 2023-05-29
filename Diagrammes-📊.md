@@ -1,7 +1,7 @@
 ![logo uml](https://static.javatpoint.com/tutorial/uml/images/uml-tutorial.png)
 
 # Diagramme de cas d'utilisation #
-```plantuml
+``` plantuml
 left to right direction
 
 actor Player_IA as P
